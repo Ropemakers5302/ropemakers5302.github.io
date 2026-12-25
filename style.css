@@ -56,3 +56,55 @@ footer { border-top: 1px solid var(--line); }
 }
 
 .portrait img { object-fit: cover; object-position: center; }
+
+/* Keep the artwork behind the content and soften it at different depths. */
+body { position: relative; isolation: isolate; min-height: 100vh; }
+body::before {
+  content: "";
+  position: fixed;
+  z-index: -2;
+  inset: -16px;
+  pointer-events: none;
+  background: url("garden-background.png") center / cover no-repeat;
+  filter: blur(7px) saturate(.88);
+}
+body::after {
+  content: "";
+  position: fixed;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(120deg, rgb(14 22 18 / 83%), rgb(13 18 16 / 48%) 62%, rgb(12 18 15 / 70%));
+}
+:root {
+  --muted: #e0e6df;
+  --accent: #d7eddd;
+  --line: rgb(237 255 243 / 28%);
+}
+.bar, .portrait, .reading, .section {
+  background: rgb(19 29 24 / 85%);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  box-shadow: inset 0 1px rgb(255 255 255 / 21%), inset 1px 0 rgb(255 255 255 / 9%), 0 12px 28px rgb(0 0 0 / 20%);
+}
+@supports (backdrop-filter: blur(1px)) {
+  .bar, .portrait, .reading, .section {
+    background: linear-gradient(145deg, rgb(236 255 242 / 12%), transparent 52%), rgb(18 28 23 / 68%);
+    backdrop-filter: blur(20px) saturate(1.22);
+  }
+}
+.bar { margin-top: 24px; padding: 16px 24px; }
+.portrait { padding: 8px; }
+.portrait > a { border-radius: 12px; }
+figcaption { padding: 0 8px 8px; }
+.reading, .section { padding: 24px 32px; }
+.section { margin-bottom: 24px; }
+.button { color: #17251b; }
+.button:hover { color: #17251b; background: #edf8ee; }
+@media (max-width: 680px) {
+  .bar { padding: 8px 16px; margin-top: 16px; }
+  .reading, .section { padding: 24px; }
+}
+@media (max-width: 360px) {
+  .bar { flex-wrap: wrap; justify-content: flex-start; }
+}
