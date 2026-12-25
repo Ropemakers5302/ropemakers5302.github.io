@@ -55,8 +55,4 @@ footer { border-top: 1px solid var(--line); }
   .entry { grid-template-columns: 48px 1fr; }
 }
 
-.portrait img { object-fit: contain; object-position: center; }
-.carousel-controls { display: flex; gap: 8px; margin-top: 8px; }
-.carousel-controls button { border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--text); padding: 8px; font: inherit; font-size: 14px; cursor: pointer; }
-.carousel-controls button:hover { color: var(--accent); }
-.carousel-controls button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.portrait img { object-fit: cover; object-position: center; }
