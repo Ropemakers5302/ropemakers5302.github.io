@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Ropemakers5302 的项目记录、学习笔记和观片随笔。">
   <title>月下手记</title>
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
   <header class="bar">
@@ -19,11 +19,16 @@
         <p>项目记录、学习笔记，<br>和看完动画之后想写下的东西。</p>
         <a class="button" href="#posts">浏览文章</a>
       </div>
-      <figure class="portrait">
+      <figure class="portrait" aria-label="酒寄彩叶图片轮播">
         <a href="https://www.cho-kaguyahime.com/#character" aria-label="查看酒寄彩叶的官方角色资料">
-          <img src="hero.png" alt="以酒寄彩叶为灵感的月夜插画" decoding="async" referrerpolicy="no-referrer">
+          <img id="iroha-photo" src="https://www.cho-kaguyahime.com/assets/img/character/character_1main.webp" alt="酒寄彩叶角色图" decoding="async" referrerpolicy="no-referrer">
         </a>
-        <figcaption><span>酒寄彩叶 · 同人插画</span><a href="https://www.cho-kaguyahime.com/#character">《超时空辉夜姬》官网</a></figcaption>
+        <figcaption><span>酒寄彩叶</span><a href="https://www.cho-kaguyahime.com/#character">《超时空辉夜姬》官网</a></figcaption>
+        <div class="carousel-controls" aria-label="轮播控制">
+          <button type="button" id="previous">上一张</button>
+          <button type="button" id="playback">暂停</button>
+          <button type="button" id="next">下一张</button>
+        </div>
       </figure>
     </section>
     <section class="section" id="posts">
@@ -39,6 +44,6 @@
     </section>
   </main>
   <footer>月下手记 <a href="https://pages.github.com/">GitHub Pages</a></footer>
+  <script src="carousel.js" defer></script>
 </body>
 </html>
-
