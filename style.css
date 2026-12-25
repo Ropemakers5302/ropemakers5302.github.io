@@ -108,3 +108,9 @@ figcaption { padding: 0 8px 8px; }
 @media (max-width: 360px) {
   .bar { flex-wrap: wrap; justify-content: flex-start; }
 }
+
+.portrait img {
+  object-fit: contain;
+  border-radius: 12px;
+  background: rgb(10 16 13 / 58%);
+}
