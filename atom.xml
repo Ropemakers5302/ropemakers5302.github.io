@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://ropemakers5302.github.io/</id>
+  <title type="text">月下手记</title>
+  <subtitle type="text">网络安全与二次元随笔</subtitle>
+  <updated>2026-12-25T00:00:00.000Z</updated>
+  <author><name>Ropemakers5302</name></author>
+  <link rel="alternate" href="https://ropemakers5302.github.io/"/>
+  <link rel="self" href="https://ropemakers5302.github.io/atom.xml"/>
+  <generator uri="https://github.com/CuteLeaf/Firefly">Firefly v6.17.0</generator>
+    <entry>
+      <id>https://ropemakers5302.github.io/posts/hello/</id>
+      <title type="text">你好，月下手记</title>
+      <published>2026-12-25T00:00:00.000Z</published>
+      <updated>2026-12-25T00:00:00.000Z</updated>
+      <author><name>Ropemakers5302</name></author>
+      <link rel="alternate" href="https://ropemakers5302.github.io/posts/hello/"/>
+      <summary type="text">从一张空白页面开始，给项目和观片笔记留个位置。</summary>
+      <content type="html"><![CDATA[<p>这个博客从一张空白页面开始。往后，这里可以记录一个项目从想法到成品的过程，也可以留存读完一本书、看完一部作品之后想回头看的东西。</p>
+<p>如果某条笔记能让几个月后的自己更快捡起一个搁置的想法，就值得写下来。</p>]]></content>
+    </entry>
+</feed>
