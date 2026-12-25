@@ -110,7 +110,11 @@ figcaption { padding: 0 8px 8px; }
 }
 
 .portrait img {
-  object-fit: contain;
+  object-fit: cover;
   border-radius: 12px;
   background: rgb(10 16 13 / 58%);
 }
+.portrait img[src$="iroha-1.png"] { object-position: center 31%; }
+.portrait img[src$="iroha-2.png"] { object-position: center 39%; }
+.portrait img[src$="iroha-3.png"] { object-position: center 39%; }
+.portrait img[src$="iroha-4.png"] { object-position: center; }
